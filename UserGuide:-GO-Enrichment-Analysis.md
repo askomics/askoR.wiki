@@ -15,7 +15,7 @@ We uses the GOs annotations file to perform enrichment analysis on differentiall
  - ```parameters$GO_max_top_terms``` &nbsp;the maximum number of GO terms plot for each GO category
  - ```parameters$GO_min_sig_genes``` &nbsp;the minimum number of significant gene(s) behind the enriched GO-term to display GO in graph
 
-If provided by the user, genes are linked to Gene Ontology (GO) annotations in the GO annotation file _([see Input files description section](https://github.com/asusete/askoR/wiki/UserGuide:-Files-Descriptions))_ making GO enrichment analysis possible. Each gene can be annotated with several terms which define biological pathways in which the genes are involved. GO terms are classified into 3 categories (MF describing the molecular activity of a gene, BP describing a broader biological process in which the gene is involved in coordination with other genes, and CC describing the cellular location in which the gene performs its function).
+If provided by the user, genes are linked to Gene Ontology (GO) annotations in the GO annotation file _([see Input files description section](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions))_ making GO enrichment analysis possible. Each gene can be annotated with several terms which define biological pathways in which the genes are involved. GO terms are classified into 3 categories (MF describing the molecular activity of a gene, BP describing a broader biological process in which the gene is involved in coordination with other genes, and CC describing the cellular location in which the gene performs its function).
 
 GO enrichment is automatically performed using the topGO package on the DE genes (up, down, or both, depending on the ```parameters$GO```) of each contrast of the experiment. The developed GOenrichment function generates numerous tables and plots. 
 
@@ -47,8 +47,8 @@ Global graphs are created, for each contrast, highlighting either the p-value or
 
 Example of global graphs:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Pvalue_BUBBLESgraph.png" alt="Pvalue_BUBBLESgraph" width="375px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Ratio_BUBBLESgraph.png" alt="Ratio_BUBBLESgraph" width="375px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Pvalue_BUBBLESgraph.png" alt="Pvalue_BUBBLESgraph" width="375px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Ratio_BUBBLESgraph.png" alt="Ratio_BUBBLESgraph" width="375px"/>
 </p>
 
 #### Detailed graphs for each GO category
@@ -56,9 +56,9 @@ To satisfy the maximum number of users, individualized graphs by GO category are
 
 Example of detailed graphs:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="275px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="275px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="275px"/>
 </p>
 <br/>
 
