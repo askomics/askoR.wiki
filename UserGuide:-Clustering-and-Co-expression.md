@@ -20,7 +20,7 @@ First, you have to define some parameters for the analysis. Here are the paramet
 
  - ```parameters$coseq_HeatmapOrderSample``` &nbsp;choose "TRUE" if you don't want the samples to be clustered and prefer to keep the initial sample order.
 
-**Note:** If a GO annotation file has been provided by the user, don't forget also to define parameters for GO enrichment analysis in each cluster ([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-Files-Descriptions) for parameters).
+**Note:** If a GO annotation file has been provided by the user, don't forget also to define parameters for GO enrichment analysis in each cluster ([Cf. GO enrichment Section](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions) for parameters).
 
 You can then run clustering analysis to highlight co-expression profiles:
 ```r
@@ -80,17 +80,17 @@ A global table is generated including the name of the genes, their cluster, thei
 
 A boxplot is produced to visualize the log scaled expression of all the genes in each cluster and each experimental condition:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Boxplots_ScaledCPM_kmeans_clr.png" alt="boxplot" width="600px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/Boxplots_ScaledCPM_kmeans_clr.png" alt="boxplot" width="600px"/>
 </p>
 
 This is also represented as a heatmap, which can more easily enable to see gene proportion in each cluster and each experimental condition:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_kmeans_clr.png" alt="heatmap" width="900px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_kmeans_clr.png" alt="heatmap" width="900px"/>
 </p>
 
 Coseq package produces probability graphs that are concatenated in one graph in ClustAndGO function. On the left you can see if clusters are robusts (if the gene is affiliated to the same cluster for more than 80% of the iterations it appears in black and its affiliation is supposed to be robust - the affiliation of red genes is less robust). On the right, you can see the number (and so evaluate the proportion) of robust and non-robust genes in each cluster:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/ClusterProbabilities_kmeans_clr_Threshold0.8.png" alt="clusterProb" width="800px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/ClusterProbabilities_kmeans_clr_Threshold0.8.png" alt="clusterProb" width="800px"/>
 </p>
 <br/>
 
@@ -103,7 +103,7 @@ In the directory of the clustering analysis, a supplementary directory is create
 
 First, for each cluster, log scaled expression is represented for the genes of the cluster. <br/><br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/ScaledExpression_kmeans_clr_Cluster_3.png" alt="cluster3a" width="400px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/ScaledExpression_kmeans_clr_Cluster_3.png" alt="cluster3a" width="400px"/>
 </p>
 <br/>
 
@@ -116,22 +116,22 @@ If a GO-annotation file is provided by the user, ClustAndGO performs automatical
 Barpgraphs for each GO category are saved with the information of the enrichment ratio, the number of genes behind the enrichment and the p-value :
 
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_BP.png" alt="BP_GOgraph" width="275px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_CC.png" alt="CC_GOgraph" width="275px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_MF.png" alt="MF_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_BP.png" alt="BP_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_CC.png" alt="CC_GOgraph" width="275px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/GOEnrichment_kmeans_clr_Cluster_3_MF.png" alt="MF_GOgraph" width="275px"/>
 </p>
 <br/> 
 
 And a synthetic plot concatenates the 3 categories :<br/><br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Ratio_BUBBLESgraph_kmeans_clr_Cluster_3.png" alt="Ratio_cluster3" width="400px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/Ratio_BUBBLESgraph_kmeans_clr_Cluster_3.png" alt="Ratio_cluster3" width="400px"/>
 </p>
 <br/>
 
 
 **B) Tabular outputs**
 
-Tabular outputs are created, identical to those produced by the GOenrichment function. _[Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)_
+Tabular outputs are created, identical to those produced by the GOenrichment function. _[Cf. GO enrichment Section](https://github.com/askomics/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)_
 
 #### Enrichment of contrast-specific genes
 
@@ -144,7 +144,7 @@ For example in cluster 3, the following plot shows that more than 750 genes are 
 
 **Be careful**: the lower the number of genes (in the contrast and/or in the cluster), the less reliable the Chi2 test is. The interpretation of the significance is then difficult. <br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/GenesInContrasts_kmeans_clr_Cluster_3.png" alt="GenesInContrasts_cluster3" width="500px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/GenesInContrasts_kmeans_clr_Cluster_3.png" alt="GenesInContrasts_cluster3" width="500px"/>
 </p>
 <br/>
 
@@ -153,7 +153,7 @@ For example in cluster 3, the following plot shows that more than 750 genes are 
 
 To identify in each cluster the DE genes specific to each contrast or common to several, the intersections between DE gene lists are represented with the UpSetR package.<br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/UpSet_kmeans_clr_Cluster_3.png" alt="UpSet_cluster3" width="700px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/UpSet_kmeans_clr_Cluster_3.png" alt="UpSet_cluster3" width="700px"/>
 </p>
 <br/>
 
@@ -169,67 +169,9 @@ IncludeNonDEgenes_InClustering(data, asko_norm, resDEG, parameters, clust)
 
 It can allow you to visualize the profile of the genes that are not DE and their proportion in the whole experiment:<br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Boxplots_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="BP_ScaledCPM_WithNonDEgenes" width="600px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/Boxplots_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="BP_ScaledCPM_WithNonDEgenes" width="600px"/>
 </p>
 <br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="HT_ScaledCPM_WithNonDEgenes" width="900px"/>
-</p>
-<br/>
-
-## Tips and tricks
-
-### How to perform a GO-enrichment analysis on a specific gene list ?
-
-If you want, you can also perform GO-enrichment on a specific list of genes (list of interest from another study, list of genes hightly expressed, ...). In this case, you can use the GOenrichment function with two supplementary parameters: the list of the names of the genes you want to analyze and the name you want to set for this list. This function produces the same outputs than the GOenrichment function used on contrasts in 'GO Enrichment Analysis' part.The directory used for the outputs is **"DEG_test/GOenrihcment/OnSpecificList_NameOfTheList/"**. Here is an example on the 1000 first genes of the list:
-
-```r
-list=rownames(resDEG[1:1000,])
-GOenrichment(resDEG, data, parameters, list, "First1000genes")
-```
-
-### How to perform a clustering analysis on a specific gene list ?
-
-On the same way, you can perform clustering on a specific list of genes (list of interest from another study, list of genes hightly expressed, ...). In this case, you can use the ClustAndGO function with two supplementary parameters: the list of the names of the genes you want to analyze and the name you want to set for this list. This function produces the same outputs than the ClustAndGO function used on all the DE genes in 'Gene clustering for Coexpression analysis' part. The directory used for the outputs is **"DEG_test/Clustering/OnSpecificList_NameOfTheList/"**.Here is an example on the 1000 first genes of the list:
-
-```r
-list=rownames(resDEG[1:1000,])
-ClustAndGO(asko_norm,resDEG,parameters, data, list, "First1000genes")
-```
-### How to extract gene informations from a specific gene list ?
-
-Another function have been developed to enable the user to obtain heatmap expression and summary table (with all informations generated during the analysis : name of the genes, normalized expression in CPM in each experimental condition, DE status in contrasts, gene description, and cluster membership).
-
-In addition to the objects "resDEG" and "data", the function needs a list containing the names of the genes you want to analyze and a name for the list. A **"DEG_test/GeneListExplore/NameOfTheList/"** directory is created. 
-
-First, you can draw a heatmap with scaled expression (CPM) of a specific gene list of interest together with the status (OVER/UNDER-differentially expressed or not). Here is an example with the first 25 genes of the dataset:
-
-```r 
-list=rownames(resDEG[1:25,])
-GeneInfo_OnList(list, resDEG, data,"First25genes")
-```
-<p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/First25genes_Complete_heatmap.png" alt="First25genes_1" width="900px"/>
-</p>
-<br/>
-
-In this heatmap, a hierarchical clustering in performed on the genes (default clustering of the Heatmap() function of the ComplexHeatmap package). But if you had run ClustAndGO analysis and so created "clust" object, you can also sort the genes by clusters by adding "clust" as a supplementary parameter:
-
-```r
-GeneInfo_OnList(list, resDEG, data, "First25genes_WithClust", clust)
-```
-<p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/First25genes_WithClust_Complete_heatmap.png" alt="First25genes_2" width="900px"/>
-</p>
-<br/>
-
-Finally, you can select the experimental conditions and/or the contrasts you want to appear in the graph (the file created contains "Subset" suffix):
-```r
-conditionsToDraw = c("AC1", "AC2", "AC3")
-contrastToDraw = c("AC1vsAC2","AC1vsAC3","AC2vsAC3")
-
-GeneInfo_OnList(list, resDEG, data,"First25genes_WithClust", clustering=clust, conditions=conditionsToDraw, contrasts=contrastToDraw)
-```
-<p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/First25genes_WithClust_Subset_heatmap.png" alt="First25genes_3" width="900px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="HT_ScaledCPM_WithNonDEgenes" width="900px"/>
 </p>
