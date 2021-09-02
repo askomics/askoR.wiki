@@ -89,7 +89,7 @@ Gene_000004 | 1 | 1 | 0 | *...* | -1 | 0 | hypothetical protein |
 
 
 You'll find in **"DEG_test/DEanalysis/images/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
+<img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
 
