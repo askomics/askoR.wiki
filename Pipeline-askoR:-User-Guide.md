@@ -1,4 +1,4 @@
-Susete Alves C., Kevin Gazengel, Fabrice Legeai<br/>
+Susete Alves C., Kévin Gazengel, Fabrice Legeai<br/>
 _INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
 <br/><br/>
 
@@ -8,10 +8,11 @@ Several steps are performed: data filters (cpm method), normalize this filtered 
 <br/><br/>
 
 **Table of contents:**
-- [Input files description](https://github.com/asusete/askoR/wiki/UserGuide:-Files-Descriptions)
-- [Initialize and load data](https://github.com/asusete/askoR/wiki/UserGuide:-Intialize-and-load-data)
-- [Filtering, Normalize and Correlation](https://github.com/asusete/askoR/wiki/UserGuide:-Exploratory-analysis-and-visualization)
-- [DE analysis](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis)
-- [Basic comparisons](https://github.com/asusete/askoR/wiki/UserGuide:-Basic-comparisons)
-- [GO Enrichment Analysis](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
-- [Co-expression and clustering](https://github.com/asusete/askoR/wiki/UserGuide:-Clustering-and-Co-expression)
+- [Input files description](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions)
+- [Initialize and load data](https://github.com/askomics/askoR/wiki/UserGuide:-Intialize-and-load-data)
+- [Filtering, Normalization and Correlation](https://github.com/askomics/askoR/wiki/UserGuide:-Exploratory-analysis-and-visualization)
+- [DE Analysis](https://github.com/askomics/askoR/wiki/UserGuide:-DE-analysis)
+- [Basic comparisons](https://github.com/askomics/askoR/wiki/UserGuide:-Basic-comparisons)
+- [GO Enrichment Analysis](https://github.com/askomics/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
+- [Co-Expression Analysis](https://github.com/askomics/askoR/wiki/UserGuide:-Co-Expression-Analysis)
+- [Tips and Tricks](https://github.com/askomics/askoR/wiki/UserGuide:-Tips-and-tricks)
