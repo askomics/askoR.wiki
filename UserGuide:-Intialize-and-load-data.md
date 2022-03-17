@@ -15,10 +15,12 @@ parameters<-Asko_start()
 ```
 Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder) and if you use the AskoR.R script, specify its path as well.
 <br/>
-All the generated files and images will be in a folder named by default **"AskoRanalysis"**, you can change this name: 
+All the generated files and images will be in a folder named by default **"AskoRanalysis"**, you can change this name and give a project name for your analysis: 
 ```r
 # output directory name (default AskoRanalysis)
 parameters$analysis_name="DEG_test"
+# project name (default DEprj)
+parameters$projectName= "TestProject"
 ```
 Once these steps have been completed, you can enter the names of the different files used in the analysis:
 ```r
@@ -86,11 +88,13 @@ It's time to load your data:
 data<-loadData(parameters)
 ##
 ## Created directories:
-##   ./DEG_test/ 
-##	 ./DEG_test/DataExplore/ 
-##	 ./DEG_test/DEanalysis/ 
-##   ./DEG_test/DEanalysis/Images/ 
-##   ./DEG_test/DEanalysis/AskoTables/ 
+##    ./DEG_test/ 
+##    ./DEG_test/DataExplore/ 
+##    ./DEG_test/NormCountsTables/ 
+##    ./DEG_test/DEanalysis/ 
+##    ./DEG_test/DEanalysis/DEimages/ 
+##    ./DEG_test/DEanalysis/DEtables/ 
+##    ./DEG_test/DEanalysis/AskoTables/ 
 ## 
 ## Samples:
 ##  [1] "AC1R1" "AC1R2" "AC1R3" "BC1R1" "BC1R2" "BC1R3" "AC2R1" "AC2R2" "AC2R3"
@@ -119,9 +123,10 @@ data<-loadData(parameters)
 You can see that two folders have been created in DEG_test:
   
  - **DataExplore:** will contain all images created by _filtering_, _normalization_ and _correlation_ functions.
- - **DEanalysis** with two sub-folder : <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1) **AskoTables** will contain the results of the differential analysis for each contrast. These files are in a format readable by Askomics.<br/> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2) **Images** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/askomics/askoR/wiki/UserGuide:-DE-analysis))_
+ - **DEanalysis** with 3 sub-folder : <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1) **DEtables** will contain the results of the differential analysis for each contrast.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2) **DEimages** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3) **AskoTables** Same than DEtables but these files are in a format readable by Askomics.<br/> 
 
 Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. See some commands to display your data:
 ```r
