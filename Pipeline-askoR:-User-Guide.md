@@ -18,7 +18,7 @@ This package is also enriched with multiple graphic representations.
 <br/><br/>
 
 **Table of contents:**
-- [Required libraries](https://github.com/asusete/askoR/wiki/UserGuide:-Requirements)
+- [Required libraries](https://github.com/askomics/askoR/wiki/UserGuide:-Requirements)
 - [Input files description](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions)
 - [Initialize and load data](https://github.com/askomics/askoR/wiki/UserGuide:-Intialize-and-load-data)
 - [Filtering, Normalization and Correlation](https://github.com/askomics/askoR/wiki/UserGuide:-Exploratory-analysis-and-visualization)
