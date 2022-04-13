@@ -1,6 +1,7 @@
 - [Home](https://github.com/askomics/askoR/wiki)
 - [User Guide:](https://github.com/askomics/askoR/wiki/Pipeline-askoR:-User-Guide)
   - [Abstract](https://github.com/askomics/askoR/wiki/Pipeline-askoR:-User-Guide)
+  - [Required libraries](https://github.com/askomics/askoR/wiki/UserGuide:-Requirements)
   - [Input files description](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions)
   - [Initialize and load data](https://github.com/askomics/askoR/wiki/UserGuide:-Intialize-and-load-data)
   - [Filtering, Normalization and Correlation](https://github.com/askomics/askoR/wiki/UserGuide:-Data-exploration-and-visualization)
