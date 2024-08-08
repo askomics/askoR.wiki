@@ -38,7 +38,11 @@ parameters$GO_min_sig_genes = 5
 # run analysis
 GOenrichment(resDEG, data, parameters)
 ```
-A **"DEG_test/GOenrichment/OnContrasts/"** directory will be created with all GO images and tables of statistics.
+A **"DEG_test/GOenrichment/TOTAL_DEgenes/"** directory will be created with all GO images and tables of statistics for results of both (up and down) DE genes (parameters$GO = "both" ).
+
+A **"DEG_test/GOenrichment/UP_DEgenes/"** directory will be created with all GO images and tables of statistics for results of DE UP regulated genes  (parameters$GO = "up" ).
+
+A **"DEG_test/GOenrichment/DOWN_DEgenes/"** directory will be created with all GO images and tables of statistics for results of DE DOWN regulated genes  (parameters$GO = "down" ).
 
 ### Graphical outputs
 
@@ -82,7 +86,7 @@ Explications of some columns:
  <br/><br/>
 
 #### Tabular outputs for each enriched GO
-Sub-directories are created in the **"DEG_test/GOenrihcment/OnContrasts/"** directory for each contrast in which the user can find many tables resuming informations on the genes behind each enriched GO-term (name of the genes, their description if an annotation file is provided, their DE status in all contrasts, and their normalized expression in CPM in all experimental conditions).
+Sub-directories are created in **"DEG_test/GOenrihcment/TOTAL-UP-DONW_DEgenes/"** directories for each contrast in which the user can find many tables resuming informations on the genes behind each enriched GO-term (name of the genes, their description if an annotation file is provided, their DE status in all contrasts, and their normalized expression in CPM in all experimental conditions).
 
 Example:
 
