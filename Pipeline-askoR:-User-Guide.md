@@ -2,8 +2,6 @@ Susete Alves C., Kévin Gazengel, Fabrice Legeai<br/>
 _INRAE Centre Bretagne - Normandie, UMR 1349 IGEPP_
 <br/><br/>
 
-TEST edition 
-
 ## ABSTRACT
 **RNAseq data analysis tool - AskoR**<br/>
 **AskoR** is an R pipeline for gene expression analysis from RNAseq data. It performs a complete and automatic transcriptomic analysis, through the articulation of well-known R packages (EdgeR, UpSetR, topGO, Coseq). <br/>
