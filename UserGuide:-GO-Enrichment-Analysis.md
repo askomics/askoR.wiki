@@ -86,7 +86,7 @@ Explications of some columns:
  <br/><br/>
 
 #### Tabular outputs for each enriched GO
-Sub-directories are created in **"DEG_test/GOenrihcment/TOTAL-UP-DONW_DEgenes/"** directories for each contrast in which the user can find many tables resuming informations on the genes behind each enriched GO-term (name of the genes, their description if an annotation file is provided, their DE status in all contrasts, and their normalized expression in CPM in all experimental conditions).
+Sub-directories are created in **"DEG_test/GOenrihcment/TOTAL-UP-DOWN_DEgenes/"** directories for each contrast in which the user can find many tables resuming informations on the genes behind each enriched GO-term (name of the genes, their description if an annotation file is provided, their DE status in all contrasts, and their normalized expression in CPM in all experimental conditions).
 
 Example:
 
