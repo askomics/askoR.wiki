@@ -12,7 +12,8 @@ It includes theses steps:
   - descriptive analysis of data quality, 
   - differential gene expression analysis, 
   - enrichment in terms of "Gene Ontology", 
-  - clustering genes by co-expression profile. 
+  - clustering genes by co-expression profile
+  - data synthesis from lists of genes
 
 This package is also enriched with multiple graphic representations.
 <br/><br/>
