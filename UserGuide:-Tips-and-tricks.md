@@ -27,7 +27,7 @@ First, you can draw a heatmap with scaled expression (CPM) of a specific gene li
 
 ```r 
 list=rownames(resDEG[1:25,])
-GeneInfo_OnList(list, resDEG, data,"First25genes")
+GeneInfo_OnList(list, resDEG, data, parameters, "First25genes")
 ```
 <p align="center">
 <img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/First25genes_Complete_heatmap.png" alt="First25genes_1" width="900px"/>
@@ -37,7 +37,7 @@ GeneInfo_OnList(list, resDEG, data,"First25genes")
 In this heatmap, a hierarchical clustering in performed on the genes (default clustering of the Heatmap() function of the ComplexHeatmap package). But if you had run ClustAndGO analysis and so created "clust" object, you can also sort the genes by clusters by adding "clust" as a supplementary parameter:
 
 ```r
-GeneInfo_OnList(list, resDEG, data, "First25genes_WithClust", clust)
+GeneInfo_OnList(list, resDEG, data, parameters, "First25genes_WithClust", clust)
 ```
 <p align="center">
 <img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/First25genes_WithClust_Complete_heatmap.png" alt="First25genes_2" width="900px"/>
@@ -49,7 +49,7 @@ Finally, you can select the experimental conditions and/or the contrasts you wan
 conditionsToDraw = c("AC1", "AC2", "AC3")
 contrastToDraw = c("AC1vsAC2","AC1vsAC3","AC2vsAC3")
 
-GeneInfo_OnList(list, resDEG, data,"First25genes_WithClust", clustering=clust, conditions=conditionsToDraw, contrasts=contrastToDraw)
+GeneInfo_OnList(list, resDEG, data, parameters, "First25genes_WithClust", clustering=clust, conditions=conditionsToDraw, contrasts=contrastToDraw)
 ```
 <p align="center">
 <img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/First25genes_WithClust_Subset_heatmap.png" alt="First25genes_3" width="900px"/>
