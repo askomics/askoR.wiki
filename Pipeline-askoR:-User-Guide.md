@@ -22,7 +22,7 @@ This package is also enriched with multiple graphic representations.
 - [Required libraries](https://github.com/askomics/askoR/wiki/UserGuide:-Requirements)
 - [Input files description](https://github.com/askomics/askoR/wiki/UserGuide:-Files-Descriptions)
 - [Initialize and load data](https://github.com/askomics/askoR/wiki/UserGuide:-Intialize-and-load-data)
-- [Filtering, Normalization and Correlation](https://github.com/askomics/askoR/wiki/UserGuide:-Exploratory-analysis-and-visualization)
+- [Filtering, Normalization and Correlation](https://github.com/askomics/askoR/wiki/UserGuide:-Data-exploration-and-visualization)
 - [DE Analysis](https://github.com/askomics/askoR/wiki/UserGuide:-DE-analysis)
 - [Basic comparisons](https://github.com/askomics/askoR/wiki/UserGuide:-Basic-comparisons)
 - [GO Enrichment Analysis](https://github.com/askomics/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
