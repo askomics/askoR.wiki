@@ -93,4 +93,4 @@ You'll find in **"DEG_test/DEanalysis/DEimages/"** directory, les Volcano, MD pl
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
 
-<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_after_filtering.png alt="DEplot4" width="400px"/>
+<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_after_filtering.png" alt="DEplot4" width="400px"/>
