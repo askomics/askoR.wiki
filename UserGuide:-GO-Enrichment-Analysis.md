@@ -97,4 +97,4 @@ Example:
  Gene_003773 | tyrosyl-trna synthetase | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -1 | -1 | 375.692400 | 300.71430 | 306.424000 | 333.957000 | 380.2730000 | 402.9832000 | GO:0000162 | tryptophan biosynthetic process | BP
  | ... |
 
-
+Finally, for each analysis, a **"NameOfTheContrast_SignificantGO"** directory is created in which you can find, for each enriched GO-term, the genes that enabled enrichment. 
