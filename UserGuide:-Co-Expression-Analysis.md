@@ -85,7 +85,7 @@ A boxplot is produced to visualize the log scaled expression of all the genes in
 
 This is also represented as a heatmap, which can more easily enable to see gene proportion in each cluster and each experimental condition:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_kmeans_clr.png" alt="heatmap" width="900px"/>
+<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_kmeans_clr.png" alt="heatmap" width="900px"/>
 </p>
 
 Coseq package produces probability graphs that are concatenated in one graph in ClustAndGO function. On the left you can see if clusters are robusts (if the gene is affiliated to the same cluster for more than 80% of the iterations it appears in black and its affiliation is supposed to be robust - the affiliation of red genes is less robust). On the right, you can see the number (and so evaluate the proportion) of robust and non-robust genes in each cluster:
@@ -173,5 +173,5 @@ It can allow you to visualize the profile of the genes that are not DE and their
 </p>
 <br/>
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="HT_ScaledCPM_WithNonDEgenes" width="900px"/>
+<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_ScaledCPM_WithNonDEgenes_kmeans_clr.png" alt="HT_ScaledCPM_WithNonDEgenes" width="900px"/>
 </p>
