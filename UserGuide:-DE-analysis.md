@@ -68,6 +68,9 @@ resDEG<-DEanalysis(asko_norm, data, asko_data, parameters)
 ```
 For each contrast, you will find the number of over- or under-expressed genes. Genotype B does not show any major effects of the treatment, unlike genotype A. We also observe a certain number of differentially expressed genes between the genotypes. Files with complete DEG analysis results are in **DEG_test/DEanalysis/DETables/** folder. <br/><br/>
 
+This is summarized in a barplot :<br/><br/>
+<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/DEGsnumber_InContrasts.png" alt="DEplot5" width="400px"/>
+
 Each file contain statistics tests results : 
 | gene | contrast | Project | Expression | Significance | PValue | logFC | FC | FDR | logCPM | LR | AC1_NormMeanCount | AC2_NormMeanCount | AC1_CPMnormMeanCount | AC2_CPMnormMeanCount | Description |
 |:-|:-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
@@ -91,6 +94,5 @@ Gene_000004 | 1 | 1 | 0 | *...* | -1 | 0 | hypothetical protein |
 You'll find in **"DEG_test/DEanalysis/DEimages/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
+<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_Pval_Plot.png" alt="DEplot3" width="400px"/>
 
-<img src="https://github.com/kgazengel/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_after_filtering.png" alt="DEplot4" width="400px"/>
