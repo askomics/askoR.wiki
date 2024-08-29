@@ -55,8 +55,6 @@ Example of global graphs:
 <img src="https://github.com/askomics/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Ratio_BUBBLESgraph.png" alt="Ratio_BUBBLESgraph" width="375px"/>
 </p>
 
-[AC1vsAC2_Pvalue_BUBBLESgraph.png]()
-
 #### Detailed graphs for each GO category
 To satisfy the maximum number of users, individualized graphs by GO category are also created, regrouping the p-value and enrichment ratio information. 
 
