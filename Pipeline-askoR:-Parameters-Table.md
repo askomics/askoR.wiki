@@ -50,7 +50,6 @@
  ```--fc``` | ```parameters$FC``` | TRUE | FC in the summary table 
  ```--lcpm``` | ```parameters$logCPM``` | FALSE | logCPm in the summary table 
  ```--fdr``` | ```parameters$FDR``` | TRUE | FDR in the summary table 
- ```--lr``` | ```parameters$LR``` | FALSE | LR in the summary table 
  ```--sign``` | ```parameters$Sign``` | TRUE | Significance (1/0/-1) in the summary table
  ```--expr``` | ```parameters$Expression``` | TRUE | Significance expression in the summary table 
  ```--mc``` | ```parameters$mean_counts``` | TRUE | Mean counts in the summary table  
